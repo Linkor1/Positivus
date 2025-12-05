@@ -1,0 +1,126 @@
+.connect {
+    position: relative;
+    display: flex;
+    padding: 60px 100px 80px;
+    background-color: var(--color-gray);
+    border-radius: var(--border-radius-large);
+
+    &__form {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        min-width: 556px;
+        min-height: 633px;
+
+        &-radio {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            & input[type="radio"] {
+                margin: 0;
+                /* Стилі для неактивної радіокнопки */
+                appearance: none; /* Забираємо стандартний вигляд */
+                width: 28px;
+                height: 28px;
+                border: 1px solid #000000;
+                border-radius: 50%;
+                outline: none;
+                cursor: pointer;
+
+                &:checked::before {
+                    content: '';
+                    display: block;
+                    width: 16px;
+                    height: 16px;
+                    margin: 5px;
+                    border-radius: 50%;
+                    background: var(--color-accent); /* Змінюємо колір внутрішнього кола */
+                }
+            }
+
+
+            & label:not(:last-child) {
+                margin-right: 21px;
+            }
+
+            @include tablet {
+                & {
+                    justify-content: center;
+                }
+            }
+        }
+
+        &-text {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+
+            &-box {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+
+                & input, & textarea {
+                    padding: 18px 30px;
+                    border-radius: var(--border-radius);
+                }
+
+                & textarea {
+                    height: 190px;
+                    resize: none;
+                }
+            }
+        }
+
+        @include desktop {
+            & {
+                min-width: 500px;
+            }
+        }
+
+        @include mobile {
+            & {
+                min-width: 0;
+                width: 100%;
+            }
+        }
+
+        @include mobile-s {
+            & {
+                min-height: 520px;
+            }
+        }
+    }
+
+    &__img {
+        position: absolute;
+        top: 62px;
+        right: 0;
+    }
+
+    @include tablet {
+        & {
+            justify-content: center;
+        }
+    }
+
+    @include mobile {
+        & {
+            padding: 30px;
+        }
+    }
+}
+
+.button-connect {
+   
+    @include mobile-s {
+        & {
+            position: absolute;
+            top: calc(100% + 68px);
+            align-self: center;
+            min-width: calc(100% + 60px);
+        }
+    }
+}

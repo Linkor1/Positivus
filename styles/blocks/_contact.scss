@@ -1,0 +1,41 @@
+.contact {
+
+    &__block {
+        position: relative;
+        width: 100%;
+        padding: 60px;
+        background-color: var(--color-gray);
+        border-radius: var(--border-radius-large);
+        
+        &-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 26px;
+            max-width: 500px;
+
+            @include tablet {
+                max-width: 290px;
+            }
+        }
+
+        &-button {
+            align-self: start;
+        }
+
+        @include mobile-s {
+            padding: 50px;
+        }
+    }
+
+    &__img {
+        position: absolute;
+        top: -38px;
+        right: 100px;
+
+        @include tablet {
+            top: 0;
+            right: 0;
+        }
+
+    }
+}

@@ -1,0 +1,169 @@
+.footer {
+    margin-top: 40px;
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        padding: 55px 60px 50px;
+        color: var(--color-light);
+        background-color: var(--color-dark);
+        border-top-left-radius: 45px;
+        border-top-right-radius: 45px;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 66px;
+
+        &-logo {
+            filter: invert(1);
+        }
+
+        &-list {
+            display: flex;
+            gap: 40px;
+
+            @include tablet {
+                gap: 20px;
+            }
+
+            @include mobile {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;  
+            }
+        }
+
+        &-link {
+            text-decoration: underline;
+        }
+
+        &-box {
+            display: flex;
+            gap: 20px;
+
+            @include tablet {
+                flex-direction: column;
+            }
+
+            @include mobile {
+                flex-direction: row;   
+            }
+        }
+
+        @include mobile {
+            flex-direction: column;
+            gap: 30px;
+            margin-bottom: 0;
+        }
+    }
+
+    &__body {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 50px;
+
+        &-left {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        &-right {
+            display: flex;
+            gap: 20px;
+            padding: 58px 40px;
+            background-color: var(--color-dark-alt);
+            border-radius: var(--border-radius);
+
+            & input {
+                padding: 22px 35px;
+                background-color: transparent;
+                border: var(--border);
+                border-color: var(--color-light);
+                border-radius: var(--border-radius);
+
+                &::placeholder {
+                    color: var(--color-light);
+                }
+            }
+
+            @include tablet {
+                flex-direction: column;
+                padding: 30px;
+            }
+
+            @include mobile-s {
+                padding: 15px;
+            }
+        }
+
+        &-contact {
+            @include fluid-text(20, 18);
+        }
+
+        @include tablet {
+            gap: 10px;
+        }
+
+        @include mobile {
+            flex-direction: column;
+            gap: 40px;
+            text-align: center;
+            
+            & h2 {
+                align-self: center;
+            }
+        }
+    }
+
+    &__bottom {
+        display: flex;
+        padding-top: 50px;
+        gap: 40px;
+        border-top: var(--border);
+        border-top-color: var(--color-light);
+
+        & a {
+            text-decoration: underline;
+        }
+
+        @include mobile {
+            flex-direction: column; 
+            padding-top: 20px;
+            gap: 20px;
+            text-align: center;
+        }
+
+    }
+
+    &-button {
+        color: black;
+        background-color: var(--color-accent);
+        text-wrap: nowrap;
+
+        @include hover {
+            color: var(--color-accent);
+            background-color: var(--color-dark);
+            border: var(--border);
+            border-color: var(--color-accent);
+        }
+    }
+
+    @include mobile-s {
+        margin-top: 140px;
+    }
+}
+
+.background-accent {
+    width: fit-content;
+    padding-inline: 7px;
+    margin-bottom: 7px;
+    text-align: center;
+    color: black;
+    background-color: var(--color-accent);
+    border-radius: var(--border-radius-small);
+}

@@ -1,0 +1,132 @@
+.header {
+    margin-top: 60px;
+
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+    }
+
+    &__manu {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        &-list {
+            display: flex;
+            gap: 40px;
+        }
+
+        &-link{
+            display: flex;
+            align-items: center;
+            height: 56px;
+            font-size: 20px;
+        }     
+    }
+
+    &__modal {
+        max-width: 100vw;
+        min-height: 100vh;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        border: none;
+    }
+
+    @include desktop {
+        &{
+            margin-top: 30px;
+
+            &__inner {
+                gap: 30px;
+            }
+
+            &__manu {
+                &-list {
+                    gap: 30px;
+                }
+
+                &-link{
+                    font-size: 18px;
+                }     
+            }
+
+            &__button {
+                padding-inline: 20px;
+                font-size: 18px;
+            }
+        }
+
+    }
+    @include tablet {
+        &__logo {
+            width: 150px;
+        }
+
+        &__inner {
+            gap: 16px;
+        }
+
+        &__manu {
+            &-list {
+                gap: 16px;
+            }
+
+            &-link{
+                font-size: 16px;
+            }     
+        }
+
+        &__button {
+            padding-inline: 15px;
+            font-size: 16px;
+        }
+        
+    }
+      
+}
+
+.modal__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 20px;
+    height: 100%;
+    
+    &-close {
+        position: relative;
+        top: 11px;
+        left: 2px;
+        align-self: flex-end;
+        width: 68px;
+        height: 68px;
+        background-color: transparent;
+
+        &::after , &::before {
+            @include abs-center;
+
+            content: '';
+            width: 50%;
+            height: 2px;
+            background-color: var(--color-dark);
+        }
+
+        &::after {
+            rotate: 45deg;
+        }
+
+        &::before {
+            rotate: -45deg;
+        }
+    }
+
+    &-list {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 70px;
+        font-size: 20px;
+    }
+}

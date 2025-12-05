@@ -1,0 +1,131 @@
+.testimonials {
+    display: flex;
+    flex-direction: column;
+    padding-block: 76px;
+    color: var(--color-light);
+    background-color: var(--color-dark);
+    border-radius: var(--border-radius-large);
+    gap: 124px;
+    
+    & .slider {
+        display: flex;
+        width: 100%;
+        height: 335px;
+        gap: 50px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        &__item {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-width: 606px;
+            height: 335px;
+            margin-inline: 20px;
+
+            &-title {
+                position: relative;
+                width: 100%;
+                height: 238px;
+                padding: 50px;
+                border-radius: var(--border-radius-large);
+                border: var(--border);
+                border-color: var(--color-accent);
+                
+                &-stick {
+                    position: absolute;
+                    bottom: -2px;
+                    left: 61px;
+                    height: 3px;
+                    width: 50px;
+                    background-color: var(--color-dark);
+                }
+
+                &::after, &::before {
+                    content: '';
+                    position: absolute;
+                }
+
+                &::after {
+                    bottom: -14px;
+                    left: 80px;
+                    height: 1px;
+                    width: 36px;
+                    background-color: var(--color-accent);
+                    rotate: -45deg;
+                }
+
+                &::before {
+                    bottom: -14px;
+                    left: 55px;
+                    height: 1px;
+                    width: 36px;
+                    background-color: var(--color-accent);
+                    rotate: 45deg;
+                }
+
+                @include mobile {
+                    height: fit-content;
+                }
+
+                @include mobile-s {
+                    padding: 30px;
+                }
+            }
+
+            &-subtitle {
+                display: flex;
+                flex-direction: column;
+                align-self: flex-start;
+                padding-top: 40px;
+                padding-left: 80px;
+
+                @include mobile-s {
+                    padding-left: 20px;
+                }
+            }
+
+            @include mobile {
+                min-width: calc(100% - 40px);
+                height: fit-content;
+            }
+        }
+        @include mobile {
+            height: fit-content;
+        }
+        
+    }
+
+    @include mobile {
+        padding-block: 30px;
+        gap: 50px;
+    }
+
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+
+    &__link {
+        display: flex;
+        gap: 20px;
+
+        a {
+            clip-path: polygon(0.75% 0.25%, 50.49% 15.92%, 100% 0.25%, 84.71% 49.87%, 100% 99.5%, 50.49% 83.83%, 0.75% 99.5%, 16.79% 49.87%);
+            width: 14px;
+            height: 14px;
+            background-color: var(--color-light);
+        }
+    }
+
+
+    
+}

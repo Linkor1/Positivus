@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positivus website</title>
+    <meta
+      name="description"
+      content="Our digital marketing agency helps businesses succeed online with SEO, PPC, social media marketing, and content creation — driving growth and digital success.">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__inner container">
+            <a href="#" class="header__logo logo">
+              <img 
+                src="images/Logo.svg" 
+                alt="Positivus" 
+                class="logo__image" 
+                width="220px"
+                height="56px"
+                loading="lazy">
+            </a>
+            <nav class="header__manu hidden-mobile">
+              <ul class="header__manu-list">
+                <li class="header__manu-item">
+                  <a href="#" class="header__manu-link">About us</a>
+                </li>
+                <li class="header__manu-item">
+                  <a href="#" class="header__manu-link">Services</a>
+                </li>
+                <li class="header__manu-item">
+                  <a href="#" class="header__manu-link">Use Cases</a>
+                </li>
+                <li class="header__manu-item">
+                  <a href="#" class="header__manu-link">Pricing</a>
+                </li>
+                <li class="header__manu-item">
+                  <a href="#" class="header__manu-link">Blog</a>
+                </li>
+              </ul>
+            </nav>
+            <button class="header__button button button-transparent hidden-mobile">
+              Request a quote 
+            </button>
+            <button class="header__burger-button button burger-button visible-mobile" onclick="headerBurgerButtonKey.showModal()">
+              <span class="visually-hidden">burger button</span>
+            </button>
+            <dialog class="header__modal modal visible-mobile" id="headerBurgerButtonKey">
+              <form class="modal__inner" method="dialog">
+                <button class="modal__inner-close  button" type="submit">
+                  <span class="visually-hidden">Close modal window</span>
+                </button>
+                <ul class="modal__inner-list">
+                  <li class="modal__inner-item">
+                    <a href="#" class="modal__inner-link">About us</a>
+                  </li>
+                  <li class="modal__inner-item">
+                    <a href="#" class="modal__inner-link">Services</a>
+                  </li>
+                  <li class="modal__inner-item">
+                    <a href="#" class="modal__inner-link">Use Cases</a>
+                  </li>
+                  <li class="modal__inner-item">
+                    <a href="#" class="modal__inner-link">Pricing</a>
+                  </li>
+                  <li class="modal__inner-item">
+                    <a href="#" class="modal__inner-link">Blog</a>
+                  </li>
+                </ul>
+                <button class="modal__button button button-transparent">
+                  Request a quote 
+                </button>
+              </form>
+            </dialog>
+        </div>
+    </header>
+    <main class="content container">
+      <section class="section">
+        <div class="section__body">
+          <div class="hero">
+            <div class="hero__body">
+              <h1 class="hero__body-head">Navigating the digital landscape for success</h1>
+              <p>Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.</p>
+              <button class="hero__body-button button">Book a consultation</button>
+              <img src="./images/hero_image.svg" alt="" class="hero__body-img" width="600px" height="515px" loading="lazy">
+            </div>
+          </div>
+          <div class="partners">
+            <ul class="partners-list">
+              <li class="partners-item">
+                <img src="./images/Amazon.svg" alt="Amazon" width="128px" height="48px">
+              </li>
+              <li class="partners-item">
+                <img src="./images/Dribbble.svg" alt="Dribbble" width="128px" height="48px">
+              </li>
+              <li class="partners-item">
+                <img src="./images/HubSpot.svg" alt="HubSpot" width="128px" height="48px">
+              </li>
+              <li class="partners-item">
+                <img src="./images/Notion.svg" alt="Notion" width="128px" height="48px">
+              </li>
+              <li class="partners-item">
+                <img src="./images/Netflix.svg" alt="Netflix" width="128px" height="48px">
+              </li>
+              <li class="partners-item">
+                <img src="./images/Zoom.svg" alt="Zoom" width="128px" height="48px">
+              </li>
+            </ul>
+          
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Services</mark>
+          </h2>
+          <p style="max-width: 580px;">At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include:</p>
+        </div>
+        <div class="section__body">
+          <div class="services">
+            <ul class="services__list">
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Search engine</mark><br><mark>optimization</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div>
+                  </div>
+                  <img src="/images/card_img1.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Pay-per-click</mark><br><mark>advertising</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div> 
+                  </div>
+                  <img src="/images/card_img2.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Social Media</mark><br><mark>Marketing</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div>
+                  </div>
+                  <img src="/images/card_img3.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Email</mark><br><mark>Marketing</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div>
+                  </div>
+                  <img src="/images/card_img4.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Content</mark><br><mark>Creation</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div>
+                  </div>
+                  <img src="/images/card_img5.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+              <li class="services__item">
+                <div class="card">
+                  <div class="card__content">
+                    <h3 class="card__content-head"><mark>Analytics and</mark><br><mark>Tracking</mark></h3>
+                    <div class="card__content-wrapper">
+                      <a href="#" class="card__content-wrapper-arrow">
+                        <img src="/images/card_arrow.svg" alt="->" width="41px" height="41px" loading="lazy">
+                      </a>
+                      <span class="hidden-mobile-s">Learn more</span>
+                    </div>
+                  </div>
+                  <img src="/images/card_img6.svg" alt="" class="card__img" loading="lazy">
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__body">
+          <div class="contact">
+            <div class="contact__block">
+              <div class="contact__block-wrapper">
+                <h3 class="contact__block-head">Let’s make things happen</h3>
+                <p>Contact us today to learn more about how our digital marketing services can help your business grow and succeed online.</p>
+                <button class="button contact__block-button">Get your <span class="hidden-mobile">free </span>proposal</button>
+              </div>
+              <img src="/images/contact_img.svg" alt="" class="contact__img hidden-mobile">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Case Studies</mark>
+          </h2>
+          <p style="max-width: 580px;">Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+        </div>
+        <div class="section__body">
+          <div class="studies">
+            <div class="slider">
+              <div class="slider__item">
+                <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+                <a href="#" class="slider__item-link">
+                  <span>Learn more</span>
+                  <img src="/images/card_arrow.svg" alt="" width="28px" height="28px" loading="lazy">
+                </a>
+              </div>
+              <div class="slider__item">
+                <p>For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.</p>
+                <a href="#" class="slider__item-link">
+                  <span>Learn more</span>
+                  <img src="/images/card_arrow.svg" alt="" width="28px" height="28px" loading="lazy">
+                </a>
+              </div>
+              <div class="slider__item">
+                <p>For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.</p>
+                <a href="#" class="slider__item-link">
+                  <span>Learn more</span>
+                  <img src="/images/card_arrow.svg" alt="" width="28px" height="28px" loading="lazy">
+                </a>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Our Working Process </mark>
+          </h2>
+          <p style="max-width: 292px;">Step-by-Step Guide to Achieving Your Business Goals</p>
+        </div>
+        <div class="section__body">
+          <div class="process">
+            <ul class="process__list">
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>01</span>Consultation</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>02</span>Research and Strategy Development</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>03</span>Implementation</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>04</span>Monitoring and Optimization</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>05</span>Reporting and Communication</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+              <li class="process__item">
+                <div class="process__item-main">
+                  <h3 class="process__item-name"><span>06</span>Continual Improvement</h3>
+                  <button class="button process-button" type="button" aria-label="Open dropdown"></button>
+                </div>
+                <div class="process__item-dropdown visually-hidden">
+                  <hr>
+                  <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Team</mark>
+          </h2>
+          <p style="max-width: 473px;">Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+        </div>
+        <div class="section__body">
+          <div class="team">
+            <div class="team__cards">
+              <ul class="team__list">
+                <li class="team__items">
+                  <div class="team__items-head">
+                    <img src="/images/team_img1.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>John Smith</span>
+                      <p>CEO and Founder</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy</p>
+                </li>
+                <li class="team__items">
+                  <div class="team__items-head">
+                    <img src="/images/team_img2.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>Jane Doe</span>
+                      <p>Director of Operations</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>7+ years of experience in project management and team leadership. Strong organizational and communication skills</p>
+                </li>
+                <li class="team__items">
+                  <div class="team__items-head">
+                    <img src="/images/team_img3.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>Michael Brown</span>
+                      <p>Senior SEO Specialist</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization</p>
+                </li>
+                <li class="team__items">
+                  <div class="team__items-head">
+                    <img src="/images/team_img4.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>Emily Johnson</span>
+                      <p>PPC Manager</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis</p>
+                </li>
+                <li class="team__items hide-js hidden-mobile">
+                  <div class="team__items-head">
+                    <img src="/images/team_img5.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>Brian Williams</span>
+                      <p>Social Media Specialist</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement</p>
+                </li>
+                <li class="team__items hide-js hidden-mobile">
+                  <div class="team__items-head">
+                    <img src="/images/team_img6.jpg" alt="" loading="lazy">
+                    <div class="team__items-head-box">
+                      <span>Sarah Kim</span>
+                      <p>Content Creator</p>
+                    </div>
+                    <img src="/images/team_icon.svg" alt="" loading="lazy">
+                  </div>
+                  <hr>
+                  <p>2+ years of experience in writing and editing Skilled in creating compelling, SEO-optimized content for various industries</p>
+                </li>
+              </ul>
+            </div>
+            <button class="button team-button">See all team</button>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Testimonials</mark>
+          </h2>
+          <p style="max-width: 473px;">Hear from Our Satisfied Clients: Read Our Testimonials to Learn More about Our Digital Marketing Services</p>
+        </div>
+        <div class="section__body">
+          <div class="testimonials">
+            <div class="slider" id="testimonials-slider">
+              <div class="slider__item testimonials-slider__item" id="slide-1">
+                <div class="slider__item-title">
+                  <p>"We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence."</p>
+                  <div class="slider__item-title-stick"></div>
+                </div>
+                <div class="slider__item-subtitle">
+                  <span style="color: var(--color-accent);">John Smith</span>
+                  <span>Marketing Director at XYZ Corp</span>
+                </div>
+              </div>
+              <div class="slider__item testimonials-slider__item" id="slide-2">
+                <div class="slider__item-title">
+                  <p>"We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence."</p>
+                  <div class="slider__item-title-stick"></div>
+                </div>
+                <div class="slider__item-subtitle">
+                  <span style="color: var(--color-accent);">John Smith</span>
+                  <span>Marketing Director at XYZ Corp</span>
+                </div>
+              </div>
+              <div class="slider__item testimonials-slider__item" id="slide-3">
+                <div class="slider__item-title">
+                  <p>"We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence."</p>
+                  <div class="slider__item-title-stick"></div>
+                </div>
+                <div class="slider__item-subtitle">
+                  <span style="color: var(--color-accent);">John Smith</span>
+                  <span>Marketing Director at XYZ Corp</span>
+                </div>
+              </div>
+            </div>
+            <div class="controls">
+              <button class="button controls-button" type="button" aria-label="Move left">
+                <img src="/images/controls_arrow.svg" alt="" class="controls__arrow" style="rotate: 180deg;">
+              </button>
+              <div class="controls__link">s
+                <a href="#slide-1" aria-label="Scroll to slide-1"></a>
+                <a href="#slide-2" aria-label="Scroll to slide-2"></a>
+                <a href="#slide-3" aria-label="Scroll to slide-3"></a>
+              </div>
+              <button class="button controls-button" type="button" aria-label="Move right">
+                <img src="/images/controls_arrow.svg" alt="" class="controls__arrow">
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__header-head">
+            <mark>Contact Us</mark>
+          </h2>
+          <p style="max-width: 323px;">Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+        </div>
+        <div class="section__body">
+          <div class="connect">
+            <form action="" class="connect__form">
+              <div class="connect__form-radio">
+                <input type="radio" id="Say" name="drone" value="Say" checked />
+                <label for="Say">Say Hi</label>
+                <input type="radio" id="Get" name="drone" value="Get"/>
+                <label for="Get">Get a Quote</label>
+              </div>
+              <div class="connect__form-text">
+                <div class="connect__form-text-box">
+                  <label>Name</label>
+                  <input type="text" placeholder="Name">
+                </div>
+                <div class="connect__form-text-box">
+                  <label>Email*</label>
+                  <input type="email" placeholder="Email">
+                </div>
+                <div class="connect__form-text-box">
+                  <label>Message*</label>
+                  <textarea name="" id="" placeholder="Message"></textarea>
+                </div>
+               
+              </div>
+              <button class="button button-connect">Send Message</button>
+            </form>
+            <img src="/images/connct_img.png" alt="" class="connect__img hidden-tablet">
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer container">
+      <div class="footer__wrapper">
+        <div class="footer__header">
+          <a href="#" class="footer__header-logo logo">
+                <img 
+                  src="images/Logo.svg" 
+                  alt="Positivus" 
+                  class="logo__image" 
+                  width="180px"
+                  height="29px"
+                  loading="lazy">
+          </a>
+          <nav class="footer__header-manu">
+            <ul class="footer__header-list">
+              <li class="footer__header-item">
+                <a href="#" class="footer__header-link">About us</a>
+              </li>
+              <li class="footer__header-item">
+                <a href="#" class="footer__header-link">Services</a>
+              </li>
+              <li class="footer__header-item">
+                <a href="#" class="footer__header-link">Use Cases</a>
+              </li>
+              <li class="footer__header-item">
+                <a href="#" class="footer__header-link">Pricing</a>
+              </li>
+              <li class="footer__header-item">
+                <a href="#" class="footer__header-link hidden-mobile">Blog</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="footer__header-box hidden-tablet">
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-instagram.svg" alt="instagram" width="30px" height="30px" loading="lazy">
+            </a>
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-facebook.svg" alt="facebook" width="30px" height="30px" loading="lazy">
+            </a>
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-twitter.svg" alt="twitter" width="30px" height="30px" loading="lazy">
+            </a>
+          </div>
+        </div>
+        <div class="footer__body">
+          <div class="footer__body-left">
+            <h2 class="background-accent footer__body-contact">Contact us:</h2>
+            <span>Email: <a href="#">info@positivus.com</a></span>
+            <span>Phone: 555-567-8901</span>
+            <address>Address: 1234 Main St<br>Moonstone City, Stardust State 12345</address>
+          </div>
+          <form class="footer__body-right">
+            <input type="email" name="" id="" placeholder="Email">
+            <button class="button footer-button">Subscribe to news</button>
+          </form>
+          <div class="footer__header-box visible-tablet">
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-instagram.svg" alt="instagram" width="30px" height="30px" loading="lazy">
+            </a>
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-facebook.svg" alt="facebook" width="30px" height="30px" loading="lazy">
+            </a>
+            <a href="#" class="footer__header-icon">
+              <img src="/images/footer-twitter.svg" alt="twitter" width="30px" height="30px" loading="lazy">
+            </a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2023 Positivus. All Rights Reserved.</span>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      
+    </footer>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const processBtns = document.querySelectorAll('.process-button');
+        processBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const item = btn.closest('.process__item');
+            const dropdown = item.querySelector('.process__item-dropdown');
+            if (dropdown) {
+              dropdown.classList.toggle('visually-hidden');
+              if (!dropdown.classList.contains('visually-hidden')) {
+                item.style.backgroundColor = 'var(--color-accent)';
+                btn.style.backgroundColor = 'var(--color-gray)';
+                btn.style.setProperty('--rotate', '0');
+              } else {
+                item.style.backgroundColor = '';
+                btn.style.backgroundColor = '';
+                btn.style.setProperty('--rotate', '90deg');
+              }
+            }
+          });
+        });
+
+        const teamBtn = document.querySelector('.team-button');
+
+        teamBtn.addEventListener('click', () => {
+          const teamItems = document.querySelectorAll('.hide-js');
+          teamItems.forEach(item => {
+            item.classList.toggle('hidden-mobile');
+          });
+        });
+
+
+        //Slider - start -------------------------------
+        const slider = document.querySelector('#testimonials-slider');
+        const items = document.querySelectorAll('.testimonials-slider__item');
+        const prevBtn = document.querySelectorAll('.controls-button')[0];
+        const nextBtn = document.querySelectorAll('.controls-button')[1];
+        
+        let currentIndex = 0;
+
+        const scrollToSlide = (index) => {
+          const slide = items[index];
+          if (slide) {
+            slide.scrollIntoView({ behavior: 'smooth' });
+          }
+        };
+
+        prevBtn.addEventListener('click', () => {
+          if (currentIndex > 0) {
+            currentIndex--;
+            scrollToSlide(currentIndex);
+          }
+        });
+
+        nextBtn.addEventListener('click', () => {
+          if (currentIndex < items.length - 1) {
+            currentIndex++;
+            scrollToSlide(currentIndex);
+          }
+        });
+
+        // Optional: оновлюй індекс при ручному скролі
+        slider.addEventListener('scroll', () => {
+          const scrollLeft = slider.scrollLeft;
+          const width = slider.offsetWidth;
+          currentIndex = Math.round(scrollLeft / width);
+        });
+        
+        //Slider - end ----------------------------
+
+      })
+      
+
+
+
+
+    </script>
+</body>
+</html>

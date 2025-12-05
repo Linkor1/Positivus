@@ -1,0 +1,123 @@
+.process {
+    
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 41px 60px;
+        background-color: var(--color-gray);
+        border-radius: var(--border-radius-large);
+        border: var(--border);
+        box-shadow: var(--shadow);
+
+        &-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        &-name {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+
+            & span {
+                font-size: 60px;
+
+                @include mobile {
+                    & {
+                        font-size: 30px;
+                    }
+                }
+
+                @include mobile-s {
+                & {
+                    font-size: 18px;
+                }
+            }
+            }
+
+            @include mobile {
+                & {
+                    gap: 15px;
+                }
+            }
+
+            @include mobile-s {
+                & {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        &-dropdown {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+
+            & hr {
+                width: 100%;
+                padding: 1px;
+                margin-block: 30px;
+                background-color: var(--color-dark);
+            }
+        }
+
+        @include mobile {
+            & {
+                padding: 30px 30px;
+            }
+        }
+        @include mobile-s {
+            & {
+                padding: 15px 15px;
+            }
+        }
+
+    }
+
+    &-button {
+        --rotate: 90deg;
+
+        position: relative;
+        min-width: 58px;
+        height: 58px;
+        padding: 0;
+        background-color: transparent;
+        border-radius: 100%;
+
+        &::after, &::before {
+            @include abs-center;
+
+            content: '';
+            width: 25px;
+            height: 6px;
+            background-color: var(--color-dark);
+
+            @include mobile-s {
+                & {
+                    width: 15px;
+                    height: 3px;
+                }
+            }
+        }
+
+        &::before {
+            rotate: var(--rotate);
+        }
+
+        @include mobile-s {
+            & {
+                min-width: 35px;
+                height: 35px;
+            }
+        }
+    }
+
+}
